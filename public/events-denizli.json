@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-05T22:59:41+00:00",
-  "count": 24,
+  "updatedAt": "2026-12-06T11:14:28+00:00",
+  "count": 23,
   "events": [
-    {
-      "id": "biletix-5YSN7",
-      "title": "Elsa : Sihirli Macera",
-      "category": "Çocuk",
-      "startDate": "2026-12-06T13:00:00+03:00",
-      "endDate": "2026-12-06T17:00:00+03:00",
-      "venue": "Merkezefendi Belediyesi Kültür Merkezi",
-      "district": "Merkez",
-      "city": "Denizli",
-      "lat": 37.77889348902979,
-      "lng": 29.084432810039473,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5YSN5-91126su.png",
-      "price": 396,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5YSN7/TURKIYE/tr/family-elsa-sihirli-macera-06-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-5FXDE",
       "title": "İki Şehrin Hikayesi",
