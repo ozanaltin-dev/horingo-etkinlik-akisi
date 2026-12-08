@@ -2,8 +2,8 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-07T12:26:20+00:00",
-  "count": 24,
+  "updatedAt": "2026-12-08T13:50:19+00:00",
+  "count": 25,
   "events": [
     {
       "id": "biletix-5FXDE",
@@ -224,6 +224,23 @@
       "price": 1300,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/5BP67/TURKIYE/tr/art-soytarilar-14-01-2027-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-5MK87",
+      "title": "Şahane Pazar Sahnede",
+      "category": "Sahne",
+      "startDate": "2027-01-21T20:30:00+03:00",
+      "endDate": "2027-01-21T20:30:00+03:00",
+      "venue": "Nihat Zeybekçi Kongre ve Kültür Merkezi - Özay Gönlüm Salonu",
+      "district": "Pamukkale",
+      "city": "Denizli",
+      "lat": 37.7593196,
+      "lng": 29.0956603,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/51937-yatay.png",
+      "price": 1250,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/5MK87/TURKIYE/tr/art-sahane-pazar-sahnede-21-01-2027-denizli",
       "source": "biletix"
     },
     {
