@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-08T13:50:19+00:00",
-  "count": 25,
+  "updatedAt": "2026-12-09T15:47:10+00:00",
+  "count": 24,
   "events": [
-    {
-      "id": "biletix-5FXDE",
-      "title": "İki Şehrin Hikayesi",
-      "category": "Sahne",
-      "startDate": "2026-12-09T20:00:00+03:00",
-      "endDate": "2026-12-09T20:00:00+03:00",
-      "venue": "Nihat Zeybekci Kültür Merkezi - Mehmet Gazi Salonu",
-      "district": "Pamukkale",
-      "city": "Denizli",
-      "lat": 37.75890074190267,
-      "lng": 29.09609168465936,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5FXAM-ikisehirbu26.png",
-      "price": 550,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5FXDE/TURKIYE/tr/art-iki-sehrin-hikayesi-09-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-5MGBH",
       "title": "Yukatel Denizli Basket - Lions de Geneve",
@@ -85,7 +68,7 @@
       "lat": 37.74584657328995,
       "lng": 29.087497584657356,
       "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5OF86-bu26.png",
-      "price": 100,
+      "price": 421.5,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/5OF99/TURKIYE/tr/music-venus-16-12-2026-denizli",
       "source": "biletix"
