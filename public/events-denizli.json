@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-11T18:53:38+00:00",
+  "updatedAt": "2026-12-15T22:27:25+00:00",
   "count": 23,
   "events": [
-    {
-      "id": "biletix-5MGBI",
-      "title": "Yukatel Denizli Basket - Landau Lions",
-      "category": "Spor",
-      "startDate": "2026-12-15T20:00:00+03:00",
-      "endDate": "2026-12-15T20:00:00+03:00",
-      "venue": "PAU Arena Spor Salonu",
-      "district": "Pamukkale",
-      "city": "Denizli",
-      "lat": 37.73924760475687,
-      "lng": 29.09440056542808,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5MGBI-nrml.png",
-      "price": 200,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5MGBI/TURKIYE/tr/sport-yukatel-denizli-basket-landau-lions-15-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-5OF99",
       "title": "Venüs",
@@ -309,6 +292,23 @@
       "price": 1320,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/6RVR8/TURKIYE/tr/art-hastalik-hastasi-02-02-2027-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-6SGU3",
+      "title": "Ceren Sagu",
+      "category": "Konser",
+      "startDate": "2027-02-06T22:15:00+03:00",
+      "endDate": "2027-02-06T22:15:00+03:00",
+      "venue": "Hayal Kahvesi Premium Denizli",
+      "district": "Merkez",
+      "city": "Denizli",
+      "lat": 37.79022407504128,
+      "lng": 29.088333142329684,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/cerensagu-bu26.png",
+      "price": 800,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/6SGU3/TURKIYE/tr/music-ceren-sagu-06-02-2027-denizli",
       "source": "biletix"
     },
     {
