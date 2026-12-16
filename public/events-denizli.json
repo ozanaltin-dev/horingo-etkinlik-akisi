@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-16T13:52:04+00:00",
-  "count": 25,
+  "updatedAt": "2026-12-16T20:56:09+00:00",
+  "count": 24,
   "events": [
-    {
-      "id": "biletix-5OF99",
-      "title": "Venüs",
-      "category": "Konser",
-      "startDate": "2026-12-16T22:00:00+03:00",
-      "endDate": "2026-12-16T22:00:00+03:00",
-      "venue": "Holly Stone Performance Hall - Denizli",
-      "district": "Kinikli",
-      "city": "Denizli",
-      "lat": 37.74584657328995,
-      "lng": 29.087497584657356,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5OF86-bu26.png",
-      "price": 421.5,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5OF99/TURKIYE/tr/music-venus-16-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-5AP40",
       "title": "Lvbel C5",
