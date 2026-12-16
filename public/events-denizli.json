@@ -2,8 +2,8 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-15T22:27:25+00:00",
-  "count": 23,
+  "updatedAt": "2026-12-16T13:52:04+00:00",
+  "count": 25,
   "events": [
     {
       "id": "biletix-5OF99",
@@ -37,6 +37,23 @@
       "price": 850,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/5AP40/TURKIYE/tr/music-lvbel-c5-18-12-2026-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-5MGBJ",
+      "title": "Yukatel Denizli Basket - Pizzabulls Bordo Bandırma",
+      "category": "Spor",
+      "startDate": "2026-12-19T18:00:00+03:00",
+      "endDate": "2026-12-19T18:00:00+03:00",
+      "venue": "PAU Arena Spor Salonu",
+      "district": "Pamukkale",
+      "city": "Denizli",
+      "lat": 37.73924760475687,
+      "lng": 29.09440056542808,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5MGBJ-nrml.png",
+      "price": 200,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/5MGBJ/TURKIYE/tr/sport-yukatel-denizli-basket-pizzabulls-bordo-bandirma-19-12-2026-denizli",
       "source": "biletix"
     },
     {
@@ -122,6 +139,23 @@
       "price": 105000,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/6MGB0/TURKIYE/tr/sport-yukatel-denizli-basket-2026-2027-kombine-31-12-2026-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-6YSN2",
+      "title": "Kırmızı Başlıklı Kız : Dedektif Tavşan",
+      "category": "Çocuk",
+      "startDate": "2027-01-09T13:00:00+03:00",
+      "endDate": "2027-01-09T17:00:00+03:00",
+      "venue": "Merkezefendi Belediyesi Kültür Merkezi",
+      "district": "Merkez",
+      "city": "Denizli",
+      "lat": 37.77889348902979,
+      "lng": 29.084432810039473,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5YSNO-81226su.png",
+      "price": 452,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/6YSN2/TURKIYE/tr/family-kirmizi-baslikli-kiz-dedektif-tavsan-09-01-2027-denizli",
       "source": "biletix"
     },
     {
