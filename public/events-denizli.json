@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-16T20:56:09+00:00",
+  "updatedAt": "2026-12-17T09:05:14+00:00",
   "count": 24,
   "events": [
-    {
-      "id": "biletix-5AP40",
-      "title": "Lvbel C5",
-      "category": "Konser",
-      "startDate": "2026-12-18T22:30:00+03:00",
-      "endDate": "2026-12-18T22:30:00+03:00",
-      "venue": "Hayal Kahvesi Premium Denizli",
-      "district": "Merkez",
-      "city": "Denizli",
-      "lat": 37.79022407504128,
-      "lng": 29.088333142329684,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5AP31-applepie-1920.png",
-      "price": 850,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5AP40/TURKIYE/tr/music-lvbel-c5-18-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-5MGBJ",
       "title": "Yukatel Denizli Basket - Pizzabulls Bordo Bandırma",
@@ -309,6 +292,23 @@
       "price": 1320,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/6RVR8/TURKIYE/tr/art-hastalik-hastasi-02-02-2027-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-5AP40",
+      "title": "Lvbel C5",
+      "category": "Konser",
+      "startDate": "2027-02-06T19:30:00+03:00",
+      "endDate": "2027-02-06T19:30:00+03:00",
+      "venue": "Hayal Kahvesi Premium Denizli",
+      "district": "Merkez",
+      "city": "Denizli",
+      "lat": 37.79022407504128,
+      "lng": 29.088333142329684,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5AP31-applepie-1920.png",
+      "price": 850,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/5AP40/TURKIYE/tr/music-lvbel-c5-06-02-2027-denizli",
       "source": "biletix"
     },
     {
