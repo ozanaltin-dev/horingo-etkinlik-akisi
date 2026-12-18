@@ -2,8 +2,8 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-17T09:05:14+00:00",
-  "count": 24,
+  "updatedAt": "2026-12-18T17:35:28+00:00",
+  "count": 25,
   "events": [
     {
       "id": "biletix-5MGBJ",
@@ -360,6 +360,23 @@
       "price": 1000,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/6OR22/TURKIYE/tr/art-dogu-ekspresinde-cinayet-19-03-2027-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-6SO06",
+      "title": "Pinhani",
+      "category": "Konser",
+      "startDate": "2027-03-19T22:00:00+03:00",
+      "endDate": "2027-03-19T22:00:00+03:00",
+      "venue": "Hayal Kahvesi Premium Denizli",
+      "district": "Merkez",
+      "city": "Denizli",
+      "lat": 37.79022407504128,
+      "lng": 29.088333142329684,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/pinhani-gorsel-bu.png",
+      "price": 900,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/6SO06/TURKIYE/tr/music-pinhani-19-03-2027-denizli",
       "source": "biletix"
     },
     {
