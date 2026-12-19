@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-19T08:48:49+00:00",
-  "count": 24,
+  "updatedAt": "2026-12-19T16:50:08+00:00",
+  "count": 23,
   "events": [
-    {
-      "id": "biletix-5MGBJ",
-      "title": "Yukatel Denizli Basket - Pizzabulls Bordo Bandırma",
-      "category": "Spor",
-      "startDate": "2026-12-19T18:00:00+03:00",
-      "endDate": "2026-12-19T18:00:00+03:00",
-      "venue": "PAU Arena Spor Salonu",
-      "district": "Pamukkale",
-      "city": "Denizli",
-      "lat": 37.73924760475687,
-      "lng": 29.09440056542808,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5MGBJ-nrml.png",
-      "price": 200,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5MGBJ/TURKIYE/tr/sport-yukatel-denizli-basket-pizzabulls-bordo-bandirma-19-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-6T608",
       "title": "Sevgili Arsız Ölüm - Dirmit",
