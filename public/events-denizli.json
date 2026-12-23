@@ -2,8 +2,8 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-22T18:59:59+00:00",
-  "count": 25,
+  "updatedAt": "2026-12-23T09:24:33+00:00",
+  "count": 26,
   "events": [
     {
       "id": "biletix-6T608",
@@ -411,6 +411,23 @@
       "price": 1100,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/6PSTA/TURKIYE/tr/art-lady-macbeth-01-04-2027-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-6OF18",
+      "title": "Sagopa Kajmer",
+      "category": "Konser",
+      "startDate": "2027-05-01T21:00:00+03:00",
+      "endDate": "2027-05-01T21:00:00+03:00",
+      "venue": "Hayal Kahvesi Premium Denizli",
+      "district": "Merkez",
+      "city": "Denizli",
+      "lat": 37.79022407504128,
+      "lng": 29.088333142329684,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/sagopa-kajmer-3003.png",
+      "price": 1000,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/6OF18/TURKIYE/tr/music-sagopa-kajmer-01-05-2027-denizli",
       "source": "biletix"
     },
     {
