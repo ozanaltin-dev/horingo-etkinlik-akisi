@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-23T09:24:33+00:00",
-  "count": 26,
+  "updatedAt": "2026-12-23T18:52:37+00:00",
+  "count": 25,
   "events": [
-    {
-      "id": "biletix-6T608",
-      "title": "Sevgili Arsız Ölüm - Dirmit",
-      "category": "Sahne",
-      "startDate": "2026-12-23T20:30:00+03:00",
-      "endDate": "2026-12-23T20:30:00+03:00",
-      "venue": "Merkezefendi Belediyesi Kültür Merkezi",
-      "district": "Merkez",
-      "city": "Denizli",
-      "lat": 37.77889348902979,
-      "lng": 29.084432810039473,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/dirmit-4-11-26su.png",
-      "price": 1100,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/6T608/TURKIYE/tr/art-sevgili-arsiz-olum-dirmit-23-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-5HO81",
       "title": "Başar Keklik",
@@ -40,23 +23,6 @@
       "source": "biletix"
     },
     {
-      "id": "biletix-5OOT3",
-      "title": "Doksanlar Diskosu",
-      "category": "Konser",
-      "startDate": "2026-12-25T22:00:00+03:00",
-      "endDate": "2026-12-25T22:00:00+03:00",
-      "venue": "Hayal Kahvesi Premium Denizli",
-      "district": "Merkez",
-      "city": "Denizli",
-      "lat": 37.79022407504128,
-      "lng": 29.088333142329684,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/4FI16-doksanlardiskosu-2025bu.jpg",
-      "price": 151.25,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5OOT3/TURKIYE/tr/music-doksanlar-diskosu-25-12-2026-denizli",
-      "source": "biletix"
-    },
-    {
       "id": "biletix-5MGBK",
       "title": "Yukatel Denizli Basket - Fenerbahçe Tarfin",
       "category": "Spor",
@@ -71,6 +37,23 @@
       "price": 600,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/5MGBK/TURKIYE/tr/sport-yukatel-denizli-basket-fenerbahce-tarfin-26-12-2026-denizli",
+      "source": "biletix"
+    },
+    {
+      "id": "biletix-5OOT3",
+      "title": "Doksanlar Diskosu",
+      "category": "Konser",
+      "startDate": "2026-12-26T22:00:00+03:00",
+      "endDate": "2026-12-26T22:00:00+03:00",
+      "venue": "Hayal Kahvesi Premium Denizli",
+      "district": "Merkez",
+      "city": "Denizli",
+      "lat": 37.79022407504128,
+      "lng": 29.088333142329684,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/4FI16-doksanlardiskosu-2025bu.jpg",
+      "price": 151.25,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/5OOT3/TURKIYE/tr/music-doksanlar-diskosu-26-12-2026-denizli",
       "source": "biletix"
     },
     {
