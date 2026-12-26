@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-25T18:34:35+00:00",
-  "count": 26,
+  "updatedAt": "2026-12-26T17:33:12+00:00",
+  "count": 25,
   "events": [
-    {
-      "id": "biletix-5MGBK",
-      "title": "Yukatel Denizli Basket - Fenerbahçe Tarfin",
-      "category": "Spor",
-      "startDate": "2026-12-26T13:00:00+03:00",
-      "endDate": "2026-12-26T13:00:00+03:00",
-      "venue": "PAU Arena Spor Salonu",
-      "district": "Pamukkale",
-      "city": "Denizli",
-      "lat": 37.73924760475687,
-      "lng": 29.09440056542808,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/5MGBK-nrml.png",
-      "price": 600,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5MGBK/TURKIYE/tr/sport-yukatel-denizli-basket-fenerbahce-tarfin-26-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-5OOT3",
       "title": "Doksanlar Diskosu",
