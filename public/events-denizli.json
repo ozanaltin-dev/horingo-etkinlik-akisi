@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-26T17:33:12+00:00",
-  "count": 25,
+  "updatedAt": "2026-12-27T09:40:40+00:00",
+  "count": 24,
   "events": [
-    {
-      "id": "biletix-5OOT3",
-      "title": "Doksanlar Diskosu",
-      "category": "Konser",
-      "startDate": "2026-12-26T22:00:00+03:00",
-      "endDate": "2026-12-26T22:00:00+03:00",
-      "venue": "Hayal Kahvesi Premium Denizli",
-      "district": "Merkez",
-      "city": "Denizli",
-      "lat": 37.79022407504128,
-      "lng": 29.088333142329684,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/4FI16-doksanlardiskosu-2025bu.jpg",
-      "price": 151.25,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/5OOT3/TURKIYE/tr/music-doksanlar-diskosu-26-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-6MGB0",
       "title": "Yukatel Denizli Basket 2026-2027 Kombine",
