@@ -2,8 +2,8 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-27T09:40:40+00:00",
-  "count": 24,
+  "updatedAt": "2026-12-29T19:48:06+00:00",
+  "count": 25,
   "events": [
     {
       "id": "biletix-6MGB0",
@@ -108,6 +108,23 @@
       "source": "biletix"
     },
     {
+      "id": "biletix-6FX07",
+      "title": "Çocuk Sirki",
+      "category": "Çocuk",
+      "startDate": "2027-01-16T13:00:00+03:00",
+      "endDate": "2027-01-16T17:00:00+03:00",
+      "venue": "Merkezefendi Belediyesi Kültür Merkezi",
+      "district": "Merkez",
+      "city": "Denizli",
+      "lat": 37.77889348902979,
+      "lng": 29.084432810039473,
+      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/cocuksirki-8-9-26.png",
+      "price": 450,
+      "currency": "TRY",
+      "ticketUrl": "https://www.biletix.com/etkinlik/6FX07/TURKIYE/tr/family-cocuk-sirki-16-01-2027-denizli",
+      "source": "biletix"
+    },
+    {
       "id": "biletix-5MK87",
       "title": "Şahane Pazar Sahnede",
       "category": "Sahne",
@@ -187,7 +204,7 @@
       "lat": 37.77889348902979,
       "lng": 29.084432810039473,
       "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/mechulpasaguncelgorsel.jpg",
-      "price": 1332,
+      "price": 1152,
       "currency": "TRY",
       "ticketUrl": "https://www.biletix.com/etkinlik/6D719/TURKIYE/tr/art-mechul-pasa-28-01-2027-denizli",
       "source": "biletix"
