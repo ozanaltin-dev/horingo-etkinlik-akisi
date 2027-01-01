@@ -2,26 +2,9 @@
   "city": "Denizli",
   "source": "biletix",
   "note": "Yalnızca test içindir.",
-  "updatedAt": "2026-12-30T19:16:27+00:00",
-  "count": 25,
+  "updatedAt": "2027-01-01T10:30:12+00:00",
+  "count": 24,
   "events": [
-    {
-      "id": "biletix-6MGB0",
-      "title": "Yukatel Denizli Basket 2026-2027 Kombine",
-      "category": "Spor",
-      "startDate": "2026-12-31T23:59:00+03:00",
-      "endDate": "2026-12-31T23:59:00+03:00",
-      "venue": "PAU Arena Spor Salonu",
-      "district": "Pamukkale",
-      "city": "Denizli",
-      "lat": 37.73924760475687,
-      "lng": 29.09440056542808,
-      "imageUrl": "https://www.biletix.com/static/images/live/event/eventimages/6MGB0-nrml-vk-04.09.png",
-      "price": 105000,
-      "currency": "TRY",
-      "ticketUrl": "https://www.biletix.com/etkinlik/6MGB0/TURKIYE/tr/sport-yukatel-denizli-basket-2026-2027-kombine-31-12-2026-denizli",
-      "source": "biletix"
-    },
     {
       "id": "biletix-6YSN2",
       "title": "Kırmızı Başlıklı Kız : Dedektif Tavşan",
